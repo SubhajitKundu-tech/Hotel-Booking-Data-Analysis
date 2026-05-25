@@ -34,9 +34,8 @@ This project analyzes hotel booking data to uncover customer behavior, booking t
 
 ## 📊 Metrics Used
 
-* Transactions per Customer
-* Average Daily Rate (ADR)
-* Occupancy Rate
+* Total Booking
+* Total Cancellation
 * Cancellation Rate
 
 ---
